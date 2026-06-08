@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Departamento 4B — Cortometraje Animado</title>
+    <meta name="description" content="Departamento 4B — Donde el caos encuentra un hogar. Cortometraje animado 2026." />
+    <meta property="og:title" content="Departamento 4B" />
+    <meta property="og:description" content="Donde el caos encuentra un hogar. Cortometraje animado 2026." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+
+    <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+    <header class="hero" id="inicio">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+
+      <div class="hero-content">
+        <span class="badge glass">Cortometraje Animado · 2026</span>
+        <h1 class="hero-title">Departamento 4B</h1>
+        <p class="hero-tagline">"Donde el caos encuentra un hogar"</p>
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="scrollTo('video')">Ver el cortometraje</button>
+          <button class="btn-ghost glass" onclick="scrollTo('sinopsis')">Conoce más</button>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </header>
+
+    <!-- ═══════════════════════════ SINOPSIS ═══════════════════════════ -->
+    <section id="sinopsis" class="section">
+      <div class="container">
+        <div class="section-label reveal">
+          <div class="label-line"></div>
+          <span>Sinopsis</span>
+        </div>
+        <h2 class="section-title reveal">
+          Una historia de caos,<br>
+          <span class="text-accent">vínculos y hogar</span>
+        </h2>
+        <div class="glass card-glass reveal">
+          <p class="synopsis-text">
+            En el caótico <strong>Departamento 4B</strong>, cuatro personajes completamente distintos
+            se ven obligados a compartir un espacio que nunca imaginaron llamar hogar.
+            Entre malentendidos, rutinas chocantes y pequeños momentos de conexión inesperada,
+            descubren que la convivencia no es cuestión de compatibilidad, sino de voluntad.
+          </p>
+          <p class="synopsis-subtext">
+            Un cortometraje animado que celebra la diversidad, los lazos que nacen del accidente
+            y la magia que surge cuando el desorden se convierte en comunidad.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════ VIDEO ═══════════════════════════ -->
+    <section id="video" class="section">
+      <div class="container">
+        <div class="section-label reveal">
+          <div class="label-line"></div>
+          <span>El cortometraje</span>
+        </div>
+        <h2 class="section-title reveal">Míralo completo</h2>
+        <div class="video-wrapper glass reveal">
+          <div class="video-container">
+            <iframe
+              src="https://www.youtube.com/embed/dQw4w9WgXcQ?rel=0&modestbranding=1&color=white"
+              title="Departamento 4B — Cortometraje Animado"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════ GALERÍA ═══════════════════════════ -->
+    <section id="galeria" class="section section-wide">
+      <div class="container-full">
+        <div class="gallery-header reveal">
+          <div>
+            <div class="section-label">
+              <div class="label-line"></div>
+              <span>Galería</span>
+            </div>
+            <h2 class="section-title">
+              Concept Art &amp;<br>
+              <span class="text-accent">Hojas de personaje</span>
+            </h2>
+          </div>
+          <div class="carousel-controls">
+            <button class="carousel-btn" id="prevBtn" onclick="carouselPrev()">←</button>
+            <button class="carousel-btn" id="nextBtn" onclick="carouselNext()">→</button>
+          </div>
+        </div>
+
+        <div class="carousel-viewport reveal">
+          <div class="carousel-track" id="carouselTrack">
+
+            <div class="card-art glass card-hover">
+              <div class="card-image" style="background: linear-gradient(135deg,#ffd6c0,#f4b8c1,#e8a4c8)">
+                <div class="card-icon">🏠</div>
+                <span class="card-tag">Concept Art</span>
+              </div>
+              <div class="card-body">
+                <h3>Concept Art — Sala Principal</h3>
+                <p>Diseño de interiores del departamento 4B</p>
+              </div>
+            </div>
+
+            <div class="card-art glass card-hover">
+              <div class="card-image" style="background: linear-gradient(135deg,#d4c5f9,#c4b5f0,#b8a9e8)">
+                <div class="card-icon">👤</div>
+                <span class="card-tag">Personaje</span>
+              </div>
+              <div class="card-body">
+                <h3>Hoja de Personaje — Protagonista</h3>
+                <p>Turnabout y expresiones principales</p>
+              </div>
+            </div>
+
+            <div class="card-art glass card-hover">
+              <div class="card-image" style="background: linear-gradient(135deg,#bde0fe,#a8d5fa,#93c5f0)">
+                <div class="card-icon">🏠</div>
+                <span class="card-tag">Concept Art</span>
+              </div>
+              <div class="card-body">
+                <h3>Concept Art — Cocina</h3>
+                <p>Paleta de color y materiales</p>
+              </div>
+            </div>
+
+            <div class="card-art glass card-hover">
+              <div class="card-image" style="background: linear-gradient(135deg,#fef3c7,#fed7aa,#fecba0)">
+                <div class="card-icon">👤</div>
+                <span class="card-tag">Personaje</span>
+              </div>
+              <div class="card-body">
+                <h3>Hoja de Personaje — Secundario</h3>
+                <p>Diseño y variaciones de vestuario</p>
+              </div>
+            </div>
+
+            <div class="card-art glass card-hover">
+              <div class="card-image" style="background: linear-gradient(135deg,#c7d2fe,#c4b5fd,#ddd6fe)">
+                <div class="card-icon">🌙</div>
+                <span class="card-tag">Concept Art</span>
+              </div>
+              <div class="card-body">
+                <h3>Concept Art — Balcón</h3>
+                <p>Iluminación y atmósfera nocturna</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════ FICHA TÉCNICA ═══════════════════════════ -->
+    <section id="ficha" class="section">
+      <div class="container">
+        <div class="section-label reveal">
+          <div class="label-line"></div>
+          <span>Ficha técnica</span>
+        </div>
+        <h2 class="section-title reveal">Detrás del proyecto</h2>
+
+        <div class="glass card-glass reveal">
+          <table class="ficha-table">
+            <tbody>
+              <tr>
+                <td class="ficha-key">Título</td>
+                <td class="ficha-val">Departamento 4B</td>
+              </tr>
+              <tr>
+                <td class="ficha-key">Duración</td>
+                <td class="ficha-val">~5 minutos</td>
+              </tr>
+              <tr>
+                <td class="ficha-key">Formato</td>
+                <td class="ficha-val">Cortometraje animado 2D/3D · 16:9 · 1080p</td>
+              </tr>
+              <tr>
+                <td class="ficha-key">Herramientas</td>
+                <td class="ficha-val">Blender · Adobe Creative Suite · CapCut · Google AI Pro</td>
+              </tr>
+              <tr>
+                <td class="ficha-key">Fecha de producción</td>
+                <td class="ficha-val">Junio 2026</td>
+              </tr>
+              <tr>
+                <td class="ficha-key">Género</td>
+                <td class="ficha-val">Animación · Comedia · Drama cotidiano</td>
+              </tr>
+              <tr>
+                <td class="ficha-key">Idioma</td>
+                <td class="ficha-val">Español (México)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="tool-badges reveal">
+          <span class="badge glass">Blender</span>
+          <span class="badge glass">Adobe Creative Suite</span>
+          <span class="badge glass">CapCut</span>
+          <span class="badge glass">Google AI Pro</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+    <footer class="footer">
+      <div class="container">
+
+        <div class="footer-brand">
+          <h2 class="footer-title">Departamento 4B</h2>
+          <p class="footer-tagline">"Donde el caos encuentra un hogar"</p>
+        </div>
+
+        <div class="credits-grid">
+
+          <div class="credit-card">
+            <div class="credit-icon credit-icon-purple">✦</div>
+            <p class="credit-role">Autora</p>
+            <p class="credit-name">Joaly Dalidai<br>Hernandez Baeza</p>
+          </div>
+
+          <div class="credit-card">
+            <div class="credit-icon credit-icon-blue">◈</div>
+            <p class="credit-role">Asesor</p>
+            <p class="credit-name">César Octavio<br>Guerra Guerrero</p>
+          </div>
+
+          <div class="credit-card logo-placeholder">
+            <div class="logo-box">
+              <span class="logo-label">LOGO</span>
+            </div>
+            <p class="credit-role">UNACAR</p>
+            <p class="credit-institution">Universidad Autónoma del Carmen</p>
+          </div>
+
+          <div class="credit-card logo-placeholder">
+            <div class="logo-box">
+              <span class="logo-label">LOGO</span>
+            </div>
+            <p class="credit-role">IDM</p>
+            <p class="credit-institution">Ingeniería en Desarrollo Multimedia</p>
+          </div>
+
+        </div>
+
+        <hr class="footer-divider" />
+
+        <div class="footer-bottom">
+          <p>© 2026 Departamento 4B · UNACAR · IDM</p>
+          <p class="footer-note">Proyecto de titulación · Junio 2026</p>
+        </div>
+
+      </div>
+    </footer>
+
+    <script src="./src/script.js" type="module"></script>
+  </body>
+</html>

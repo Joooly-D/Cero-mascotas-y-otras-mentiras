@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/departamento-4b/"
+title = "Departamento 4B"
+version = "1.0.0"
+id = "artifacts/departamento-4b"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/departamento-4b/" ]
+localPort = 21055
+
+[services.development]
+run = "pnpm --filter @workspace/departamento-4b run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/departamento-4b", "run", "build" ]
+publicDir = "artifacts/departamento-4b/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21055"
+BASE_PATH = "/departamento-4b/"
