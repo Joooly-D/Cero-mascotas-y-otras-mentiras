@@ -24,10 +24,16 @@
       <div class="hero-content">
         <span class="badge glass">Cortometraje Animado · 2026</span>
         <h1 class="hero-title">Departamento 4B</h1>
+        <p class="hero-subtitle">¡Luces, cámara, caos!</p>
         <p class="hero-tagline">"Donde el caos encuentra un hogar"</p>
+        <p class="hero-synopsis">
+          En un departamento dividido entre el estudio de skincare de Valeria y el santuario minimalista de Mateo,
+          la armonía se rompe con la llegada de <strong>Gomi</strong>, un pequeño y caótico monstruo
+          que devora sueros faciales y destruye plantas.
+        </p>
         <div class="hero-actions">
           <button class="btn-primary" onclick="scrollTo('video')">Ver el cortometraje</button>
-          <button class="btn-ghost glass" onclick="scrollTo('sinopsis')">Conoce más</button>
+          <button class="btn-ghost glass" onclick="scrollTo('personajes')">Conoce los personajes</button>
         </div>
       </div>
 
@@ -37,28 +43,168 @@
       </div>
     </header>
 
-    <!-- ═══════════════════════════ SINOPSIS ═══════════════════════════ -->
-    <section id="sinopsis" class="section">
-      <div class="container">
+    <!-- ═══════════════════════════ SOBRE EL PROYECTO ═══════════════════════════ -->
+    <section id="proyecto" class="section">
+      <div class="container-full">
         <div class="section-label reveal">
           <div class="label-line"></div>
-          <span>Sinopsis</span>
+          <span>Sobre el proyecto</span>
         </div>
         <h2 class="section-title reveal">
-          Una historia de caos,<br>
-          <span class="text-accent">vínculos y hogar</span>
+          Worldbuilding &amp;<br>
+          <span class="text-accent">premisa</span>
         </h2>
-        <div class="glass card-glass reveal">
-          <p class="synopsis-text">
-            En el caótico <strong>Departamento 4B</strong>, cuatro personajes completamente distintos
-            se ven obligados a compartir un espacio que nunca imaginaron llamar hogar.
-            Entre malentendidos, rutinas chocantes y pequeños momentos de conexión inesperada,
-            descubren que la convivencia no es cuestión de compatibilidad, sino de voluntad.
-          </p>
-          <p class="synopsis-subtext">
-            Un cortometraje animado que celebra la diversidad, los lazos que nacen del accidente
-            y la magia que surge cuando el desorden se convierte en comunidad.
-          </p>
+
+        <div class="proyecto-grid">
+
+          <div class="proyecto-card glass reveal" style="--delay:0ms">
+            <div class="proyecto-icon" style="background: linear-gradient(135deg,#ffd6c0,#e8a4c8)">⏱</div>
+            <p class="proyecto-label">Duración</p>
+            <p class="proyecto-value">3 minutos</p>
+          </div>
+
+          <div class="proyecto-card glass reveal" style="--delay:80ms">
+            <div class="proyecto-icon" style="background: linear-gradient(135deg,#d4c5f9,#b8a9e8)">🎭</div>
+            <p class="proyecto-label">Género</p>
+            <p class="proyecto-value">Comedia familiar</p>
+          </div>
+
+          <div class="proyecto-card glass reveal" style="--delay:160ms">
+            <div class="proyecto-icon" style="background: linear-gradient(135deg,#bde0fe,#93c5f0)">📅</div>
+            <p class="proyecto-label">Ambientación</p>
+            <p class="proyecto-value">Época actual</p>
+          </div>
+
+          <div class="proyecto-premisa glass reveal" style="--delay:240ms">
+            <div class="premisa-header">
+              <div class="proyecto-icon" style="background: linear-gradient(135deg,#fef3c7,#fecba0)">💡</div>
+              <p class="proyecto-label">Premisa</p>
+            </div>
+            <p class="premisa-text">
+              Dos compañeros de cuarto con estilos de vida opuestos deben aprender a colaborar
+              y sacrificar su idea de "hogar perfecto" para proteger a una criatura indefensa.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════ PERSONAJES ═══════════════════════════ -->
+    <section id="personajes" class="section section-dark">
+      <div class="container-full">
+        <div class="section-label reveal" style="--label-color:#c4b5f0">
+          <div class="label-line" style="background: linear-gradient(to right,#c4b5f0,transparent)"></div>
+          <span style="color:#c4b5f0">Personajes</span>
+        </div>
+        <h2 class="section-title reveal" style="color:#f1eeff">
+          Conoce al elenco del<br>
+          <span style="color:#c084fc">Departamento 4B</span>
+        </h2>
+
+        <div class="chars-grid">
+
+          <!-- GOMI -->
+          <div class="char-card reveal" style="--delay:0ms">
+            <div class="char-front" style="--char-bg: linear-gradient(135deg,#6d28d9,#9333ea,#c026d3)">
+              <div class="char-glow"></div>
+              <div class="char-emoji">🟣</div>
+              <div class="char-avatar-label">Gomi</div>
+              <div class="char-tag">El corazón de la historia</div>
+            </div>
+            <div class="char-info">
+              <div class="char-name-row">
+                <h3 class="char-name">Gomi</h3>
+                <span class="char-badge" style="background:rgba(192,38,211,.15);color:#c026d3">Protagonista</span>
+              </div>
+              <p class="char-desc">
+                Monstruo doméstico de pelusa estática, curioso, juguetón y torpe.
+                Devora sueros faciales y destruye plantas… pero conquista todos los corazones.
+              </p>
+              <div class="char-traits">
+                <span class="trait">Curioso</span>
+                <span class="trait">Juguetón</span>
+                <span class="trait">Torpe</span>
+                <span class="trait">Adorable</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- VALERIA -->
+          <div class="char-card reveal" style="--delay:100ms">
+            <div class="char-front" style="--char-bg: linear-gradient(135deg,#db2777,#f43f5e,#fb923c)">
+              <div class="char-glow"></div>
+              <div class="char-emoji">💄</div>
+              <div class="char-avatar-label">Valeria</div>
+              <div class="char-tag">21 años</div>
+            </div>
+            <div class="char-info">
+              <div class="char-name-row">
+                <h3 class="char-name">Valeria</h3>
+                <span class="char-badge" style="background:rgba(219,39,119,.15);color:#db2777">21 años</span>
+              </div>
+              <p class="char-desc">
+                Creadora de contenido de belleza, perfeccionista y con un instinto maternal
+                feroz por Gomi. Su estudio de skincare es su templo… hasta que Gomi llega.
+              </p>
+              <div class="char-traits">
+                <span class="trait">Perfeccionista</span>
+                <span class="trait">Creativa</span>
+                <span class="trait">Protectora</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- MATEO -->
+          <div class="char-card reveal" style="--delay:200ms">
+            <div class="char-front" style="--char-bg: linear-gradient(135deg,#0369a1,#0284c7,#38bdf8)">
+              <div class="char-glow"></div>
+              <div class="char-emoji">📐</div>
+              <div class="char-avatar-label">Mateo</div>
+              <div class="char-tag">22 años</div>
+            </div>
+            <div class="char-info">
+              <div class="char-name-row">
+                <h3 class="char-name">Mateo</h3>
+                <span class="char-badge" style="background:rgba(3,105,161,.15);color:#0369a1">22 años</span>
+              </div>
+              <p class="char-desc">
+                Estudiante de Diseño de Interiores, metódico y controlador. Su santuario minimalista
+                es su identidad, pero Gomi le enseña a soltar el control y abrazar el caos.
+              </p>
+              <div class="char-traits">
+                <span class="trait">Metódico</span>
+                <span class="trait">Minimalista</span>
+                <span class="trait">Controlador</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- SEÑOR ROA -->
+          <div class="char-card reveal" style="--delay:300ms">
+            <div class="char-front" style="--char-bg: linear-gradient(135deg,#44337a,#6b4f9e,#8b5cf6)">
+              <div class="char-glow"></div>
+              <div class="char-emoji">🗝</div>
+              <div class="char-avatar-label">Sr. Roa</div>
+              <div class="char-tag">50–55 años</div>
+            </div>
+            <div class="char-info">
+              <div class="char-name-row">
+                <h3 class="char-name">Señor Roa</h3>
+                <span class="char-badge" style="background:rgba(107,79,158,.15);color:#7c3aed">Casero</span>
+              </div>
+              <p class="char-desc">
+                Casero estricto y disciplinado, cuya coraza irrompible se quiebra ante
+                la vulnerabilidad de Gomi. Detrás de su severidad, late un corazón inesperado.
+              </p>
+              <div class="char-traits">
+                <span class="trait">Estricto</span>
+                <span class="trait">Disciplinado</span>
+                <span class="trait">Sorprendente</span>
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
@@ -124,8 +270,8 @@
                 <span class="card-tag">Personaje</span>
               </div>
               <div class="card-body">
-                <h3>Hoja de Personaje — Protagonista</h3>
-                <p>Turnabout y expresiones principales</p>
+                <h3>Hoja de Personaje — Gomi</h3>
+                <p>Diseño y expresiones del monstruo doméstico</p>
               </div>
             </div>
 
@@ -146,8 +292,8 @@
                 <span class="card-tag">Personaje</span>
               </div>
               <div class="card-body">
-                <h3>Hoja de Personaje — Secundario</h3>
-                <p>Diseño y variaciones de vestuario</p>
+                <h3>Hoja de Personaje — Valeria</h3>
+                <p>Turnabout y variaciones de vestuario</p>
               </div>
             </div>
 
@@ -157,7 +303,7 @@
                 <span class="card-tag">Concept Art</span>
               </div>
               <div class="card-body">
-                <h3>Concept Art — Balcón</h3>
+                <h3>Concept Art — Balcón nocturno</h3>
                 <p>Iluminación y atmósfera nocturna</p>
               </div>
             </div>
@@ -187,7 +333,7 @@
               </tr>
               <tr>
                 <td class="ficha-key">Duración</td>
-                <td class="ficha-val">~5 minutos</td>
+                <td class="ficha-val">3 minutos</td>
               </tr>
               <tr>
                 <td class="ficha-key">Formato</td>
@@ -203,7 +349,11 @@
               </tr>
               <tr>
                 <td class="ficha-key">Género</td>
-                <td class="ficha-val">Animación · Comedia · Drama cotidiano</td>
+                <td class="ficha-val">Comedia familiar</td>
+              </tr>
+              <tr>
+                <td class="ficha-key">Ambientación</td>
+                <td class="ficha-val">Época actual</td>
               </tr>
               <tr>
                 <td class="ficha-key">Idioma</td>
