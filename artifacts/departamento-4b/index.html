@@ -32,8 +32,8 @@
           que devora sueros faciales y destruye plantas.
         </p>
         <div class="hero-actions">
-          <button class="btn-primary" onclick="scrollTo('video')">Ver el cortometraje</button>
-          <button class="btn-ghost glass" onclick="scrollTo('personajes')">Conoce los personajes</button>
+          <button class="btn-primary" onclick="document.getElementById('video').scrollIntoView({behavior:'smooth'})">Ver el cortometraje</button>
+          <button class="btn-ghost glass" onclick="document.getElementById('personajes').scrollIntoView({behavior:'smooth'})">Conoce los personajes</button>
         </div>
       </div>
 
@@ -379,39 +379,64 @@
     <footer class="footer">
       <div class="container">
 
+        <!-- Brand -->
         <div class="footer-brand">
           <h2 class="footer-title">Cero mascotas (y otras mentiras)</h2>
           <p class="footer-tagline">"Donde el caos encuentra un hogar"</p>
         </div>
 
-        <div class="credits-grid">
+        <!-- Two-column layout: credits + academic info -->
+        <div class="footer-body">
 
-          <div class="credit-card">
-            <div class="credit-icon credit-icon-purple">✦</div>
-            <p class="credit-role">Autora</p>
-            <p class="credit-name">Joaly Dalidai<br>Hernandez Baeza</p>
-          </div>
+          <!-- Créditos del Proyecto -->
+          <div class="footer-block">
+            <p class="footer-block-label">Créditos del Proyecto</p>
 
-          <div class="credit-card">
-            <div class="credit-icon credit-icon-blue">◈</div>
-            <p class="credit-role">Asesor</p>
-            <p class="credit-name">César Octavio<br>Guerra Guerrero</p>
-          </div>
-
-          <div class="credit-card logo-placeholder">
-            <div class="logo-box">
-              <span class="logo-label">LOGO</span>
+            <div class="footer-authors">
+              <div class="footer-author-card">
+                <div class="author-icon" style="background:linear-gradient(135deg,#7c3aed,#a78bfa)">J</div>
+                <div>
+                  <p class="author-role">Autora</p>
+                  <p class="author-name">Joaly Dalidai<br>Hernández Baeza</p>
+                </div>
+              </div>
+              <div class="footer-author-card">
+                <div class="author-icon" style="background:linear-gradient(135deg,#c026d3,#e879f9)">A</div>
+                <div>
+                  <p class="author-role">Autora</p>
+                  <p class="author-name">Alondra del Jesús<br>Cabrera Rebolledo</p>
+                </div>
+              </div>
             </div>
-            <p class="credit-role">UNACAR</p>
-            <p class="credit-institution">Universidad Autónoma del Carmen</p>
+
+            <div class="footer-advisor">
+              <p class="advisor-label">Asesor Académico</p>
+              <p class="advisor-name">César Octavio Guerra Guerrero</p>
+            </div>
           </div>
 
-          <div class="credit-card logo-placeholder">
-            <div class="logo-box">
-              <span class="logo-label">LOGO</span>
+          <!-- Divider vertical -->
+          <div class="footer-vdivider"></div>
+
+          <!-- Información Académica -->
+          <div class="footer-block">
+            <p class="footer-block-label">Información Académica</p>
+
+            <div class="footer-inst-row">
+              <div class="inst-badge">UNACAR</div>
+              <div>
+                <p class="inst-name">Universidad Autónoma del Carmen</p>
+                <p class="inst-detail">Ciudad del Carmen, Campeche · México</p>
+              </div>
             </div>
-            <p class="credit-role">IDM</p>
-            <p class="credit-institution">Ingeniería en Desarrollo Multimedia</p>
+
+            <div class="footer-inst-row" style="margin-top:20px">
+              <div class="inst-badge" style="background:linear-gradient(135deg,#0ea5e9,#38bdf8)">IDM</div>
+              <div>
+                <p class="inst-name">Ingeniería en Diseño Multimedia</p>
+                <p class="inst-detail">Proyecto de Titulación · Junio 2026</p>
+              </div>
+            </div>
           </div>
 
         </div>
@@ -420,7 +445,7 @@
 
         <div class="footer-bottom">
           <p>© 2026 Cero mascotas (y otras mentiras) · UNACAR · IDM</p>
-          <p class="footer-note">Proyecto de titulación · Junio 2026</p>
+          <p class="footer-note">Hecho con Flow &amp; CapCut · Animación con IA</p>
         </div>
 
       </div>
